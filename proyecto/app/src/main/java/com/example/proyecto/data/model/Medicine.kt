@@ -1,0 +1,12 @@
+package com.example.proyecto.data.model
+
+data class Medicine(
+    var id: Int = 0,
+    val nombre: String,
+    val categoria: String,
+    val precio: Double,
+    var stock: Int,
+    val fecha_vencimiento: String, // Formato "yyyy-MM-dd"
+    val descripcion: String = "",
+    val costo_adquisicion: Double? = null
+)
